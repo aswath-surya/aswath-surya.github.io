@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 297" width="510" height="297" role="img" aria-label="Venn diagram of four research areas">
+<style>text{font-family:"Source Serif 4","Source Serif Pro",Georgia,serif;text-anchor:middle;font-size:15.5px}</style>
+<ellipse cx="176.2" cy="121.6" rx="145.6" ry="82.5" transform="rotate(-40.06 176.2 121.6)" fill="#009E73" fill-opacity="0.07" stroke="#009E73" stroke-opacity="0.85" stroke-width="1.6"/>
+<ellipse cx="243.8" cy="139.4" rx="145.6" ry="82.5" transform="rotate(-40.06 243.8 139.4)" fill="#1f4e79" fill-opacity="0.07" stroke="#1f4e79" stroke-opacity="0.85" stroke-width="1.6"/>
+<ellipse cx="265.8" cy="139.4" rx="145.6" ry="82.5" transform="rotate(-139.94 265.8 139.4)" fill="#C99700" fill-opacity="0.07" stroke="#C99700" stroke-opacity="0.85" stroke-width="1.6"/>
+<ellipse cx="333.4" cy="121.6" rx="145.6" ry="82.5" transform="rotate(-139.94 333.4 121.6)" fill="#6A3D9A" fill-opacity="0.07" stroke="#6A3D9A" stroke-opacity="0.85" stroke-width="1.6"/>
+<text x="67.2" y="29.6" fill="#00785a">Quantum</text>
+<text x="67.2" y="47.6" fill="#00785a">simulation</text>
+<text x="445.2" y="29.6" fill="#6A3D9A">Tensor networks,</text>
+<text x="445.2" y="47.6" fill="#6A3D9A">graphical inference</text>
+<text x="145.6" y="267.6" fill="#1f4e79">Error correction</text>
+<text x="145.6" y="285.6" fill="#1f4e79">&amp; decoding</text>
+<text x="364.0" y="267.6" fill="#8c6a00">Device noise &amp;</text>
+<text x="364.0" y="285.6" fill="#8c6a00">benchmarking</text>
+</svg>

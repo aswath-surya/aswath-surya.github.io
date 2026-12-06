@@ -116,6 +116,22 @@ ol.papers .authors b { color: var(--ink); font-weight: 600; }
 ol.papers .summary { display: block; margin-top: 6px; font-size: 17px; }
 ol.papers .note { display: block; margin-top: 2px; font-size: 13.5px; color: #93969b; letter-spacing: 0.01em; }
 
+/* maps page */
+.navigation a.here { color: #ffffff; border-bottom-color: var(--gold); }
+#wrapper.wide { max-width: 1080px; }
+.section.first { margin-top: 0; }
+figure.map { margin: 0 0 48px; }
+figure.map img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 0 2px 14px rgba(11, 47, 85, 0.25);
+}
+figure.map figcaption { max-width: 720px; margin: 18px auto 0; font-size: 17px; }
+figure.map .title { display: block; font-style: italic; font-size: 20px; color: var(--navy); margin-bottom: 4px; }
+figure.map .note { display: block; margin-top: 8px; font-size: 13.5px; color: #93969b; line-height: 1.5; }
+
 @media (max-width: 720px) {
   body { font-size: 17px; }
   .band { padding-top: 32px; }

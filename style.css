@@ -121,7 +121,8 @@ ol.papers .note { display: block; margin-top: 2px; font-size: 13.5px; color: #93
 #wrapper.wide { max-width: 1080px; }
 .section.first { margin-top: 0; }
 figure.map { margin: 0 0 48px; }
-figure.map img {
+figure.map.narrow video { max-width: 760px; margin: 0 auto; }
+figure.map img, figure.map video {
   display: block;
   width: 100%;
   height: auto;

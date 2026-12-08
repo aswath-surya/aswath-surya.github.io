@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Maps | Aswath Suryanarayanan</title>
+<title>Maps &amp; misc | Aswath Suryanarayanan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..600;1,8..60,300..500&display=swap" rel="stylesheet">
@@ -17,7 +17,7 @@
     <a href="index.html#about">About</a>
     <a href="index.html#research">Research</a>
     <a href="index.html#writing">Written work</a>
-    <a class="here" href="maps.html">Maps</a>
+    <a class="here" href="maps.html">Maps &amp; misc</a>
   </nav>
 </header>
 
@@ -30,9 +30,10 @@
       <a href="maps/rivers_full.jpg"><img src="maps/rivers.jpg" alt="River networks of the Indian subcontinent, each basin in its own colour"></a>
       <figcaption>
         <span class="title">Rivers of the subcontinent</span>
-        Every channel that drains more than 25 km&sup2;, found by letting water run downhill on a
-        90&nbsp;m elevation model. Width is the area drained, colour is the mouth it reaches.
-        The pale river east of the Indus is the dry bed of the Ghaggar&ndash;Hakra.
+        I made this from the Copernicus 90&nbsp;m elevation model. Water is routed downhill from every
+        grid cell, and I kept every channel that drains more than 25&nbsp;km&sup2;. Line width goes with
+        the area drained, and each river basin has its own colour. The faint river east of the Indus
+        is the dry bed of the Ghaggar&ndash;Hakra. Click the map for the full-size version.
         <span class="note">Elevation: Copernicus GLO-90, &copy; DLR e.V. 2010&ndash;2014 and &copy; Airbus Defence and
         Space GmbH 2014&ndash;2018, provided under COPERNICUS by the European Union and ESA.</span>
       </figcaption>
@@ -44,9 +45,10 @@
       </video>
       <figcaption>
         <span class="title">Fine-particle pollution, 1998&ndash;2023</span>
-        Monthly mean PM<sub>2.5</sub> at ground level, estimated from satellites on a 2&nbsp;km grid.
-        The solid line is India's annual standard of 40&nbsp;&micro;g/m&sup3;, the dashed line the WHO
-        interim target of 15. Values before 2000 rest on fewer satellites and are less reliable.
+        Monthly mean PM<sub>2.5</sub> near the ground, from a satellite-based estimate on a 2&nbsp;km grid.
+        The solid contour is India's annual standard of 40&nbsp;&micro;g/m&sup3; and the dashed one is
+        the WHO interim target of 15&nbsp;&micro;g/m&sup3;. The panel underneath shows the fraction of
+        land above each level. The years before 2000 use fewer satellites, so I'd trust them less.
         <span class="note">PM<sub>2.5</sub>: ACAG V6.GL.02.04, Washington University in St. Louis
         (Shen et al., ACS ES&amp;T Air, 2024).</span>
       </figcaption>
@@ -55,12 +57,26 @@
     <figure class="map">
       <a href="maps/pm25_seasonal_full.png"><img src="maps/pm25_seasonal.png" alt="Six maps of the subcontinent: mean PM2.5, its trend, the size and timing of its yearly cycle, how often it exceeds 40 micrograms per cubic metre, and its trend since 2011"></a>
       <figcaption>
-        <span class="title">The same data, pixel by pixel</span>
-        A mean, a trend and a yearly cycle fitted to each pixel: (a) mean, (b) trend over the whole
-        record, (c) size of the yearly swing, (d) month in which it peaks, (e) share of months above
-        40&nbsp;&micro;g/m&sup3;, (f) trend since 2011. Hatched trends are not statistically significant.
+        <span class="title">Trends and the yearly cycle</span>
+        At each pixel I fit a mean, a linear trend and a yearly cycle to the monthly values.
+        (a) Mean. (b) Trend over 1998&ndash;2023. (c) Amplitude of the yearly cycle. (d) Month when it
+        peaks. (e) Fraction of months above 40&nbsp;&micro;g/m&sup3;. (f) Trend over 2011&ndash;2023 only.
+        Hatching marks trends that are not statistically significant.
       </figcaption>
     </figure>
+  </div>
+
+  <div class="section" id="misc">
+    <h2>Misc</h2>
+    <ol class="papers">
+      <li>
+        <a class="title" href="https://quantumcryptography.streamlit.app/">Quantum key distribution, interactive</a>
+        <span class="summary">A Streamlit app that steps through BB84 key exchange, with or without an
+        eavesdropper. It also has teaching modules and a short guide to post-quantum readiness for
+        banks.</span>
+        <span class="note">quantumcryptography.streamlit.app &middot; <a href="https://github.com/aswath-surya/qkd-streamlit-app">source</a></span>
+      </li>
+    </ol>
   </div>
 
 </div>

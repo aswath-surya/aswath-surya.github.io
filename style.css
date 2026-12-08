@@ -132,6 +132,7 @@ figure.map img, figure.map video {
 figure.map figcaption { max-width: 720px; margin: 18px auto 0; font-size: 17px; }
 figure.map .title { display: block; font-style: italic; font-size: 20px; color: var(--navy); margin-bottom: 4px; }
 figure.map .note { display: block; margin-top: 8px; font-size: 13.5px; color: #93969b; line-height: 1.5; }
+#misc ol.papers { max-width: 720px; margin: 0 auto; }
 
 @media (max-width: 720px) {
   body { font-size: 17px; }
